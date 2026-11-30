@@ -467,7 +467,7 @@ calc.simulate("Discharge at 1C until 3V", solver=solver)
 - Literature database: `LITERATURE_DATABASE.md`
 
 ### PyBaMM Resources:
-- Docs: https://docs.pybamm.org
+- Docs: https://docs.pybamm.org/en/latest/
 - GitHub: https://github.com/pybamm-team/PyBaMM
 - Discussions: https://github.com/pybamm-team/PyBaMM/discussions
 
